@@ -33,6 +33,8 @@ public class Variables {
 		String upperText = name.toUpperCase();
 		System.out.println(upperText);
 		//Print out the first three characters of the string, a new line, and then the rest of the string
+		
+		
 
 	}
 
