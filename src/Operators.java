@@ -6,7 +6,12 @@ public class Operators {
 		// TODO Auto-generated method stub
 //		Have the user enter a number, like 22
 		System.out.println("Enter a number, like 22");
-		int numorig = sc.nextInt();
+		try {
+			int numorig = sc.nextInt();
+		} catch (Exception e) {
+			System.out.println("That is not a valid number");
+			e.printStackTrace();
+		}
 		
 		int num = numorig;
 //		Subtract one from it,  22 – 1 = 21

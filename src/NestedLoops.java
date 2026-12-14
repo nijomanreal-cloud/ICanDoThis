@@ -1,9 +1,14 @@
-
+import java.util.Scanner;
 public class NestedLoops {
 
 	public static void main(String[] args) {
+		Scanner sc = new Scanner (System.in);
 		// TODO Auto-generated method stub
 //		Read in 2 numbers
+		System.out.println("Input a number:");
+		int userNum1 = sc.nextInt();		
+		System.out.println("Input another number:");
+		int userNum2 = sc.nextInt();	
 //		Create a multiplication table based on those.
 //		Example: 2,6
 //		x	2	3	4	5	6
